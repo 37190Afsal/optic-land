@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E7F2FE"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="marble" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#F8FBFF"/>
+      <stop offset="50%" stop-color="#EDF4FC"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <radialGradient id="drop" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#071D3D" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#071D3D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="295" fill="url(#wall)"/>
+  <!-- Soft indoor plant silhouette -->
+  <g opacity="0.72">
+    <rect x="442" y="190" width="84" height="72" rx="14" fill="#DCE8F6"/>
+    <path d="M484 194 C470 140 436 125 426 105 C455 112 478 145 484 194 Z" fill="#6AA87B"/>
+    <path d="M484 194 C484 132 496 96 510 74 C512 108 504 152 484 194 Z" fill="#4D8F61"/>
+    <path d="M484 194 C505 148 538 134 554 114 C534 146 512 174 484 194 Z" fill="#7AB88A"/>
+  </g>
+  <!-- Marble surface -->
+  <rect y="260" width="600" height="190" fill="url(#marble)"/>
+  <path d="M0 305 Q180 288 360 322 T600 296" fill="none" stroke="#D5E3F3" stroke-width="2.5"/>
+  <path d="M40 385 Q240 350 420 392 T600 370" fill="none" stroke="#DCE8F6" stroke-width="2"/>
+  <ellipse cx="295" cy="368" rx="195" ry="24" fill="url(#drop)"/>
+  <!-- Tortoise-Navy Optical Frame -->
+  <path d="M126 248 L214 192 C226 186 236 190 238 196" fill="none" stroke="#101C32" stroke-width="8" stroke-linecap="round"/>
+  <path d="M464 248 L384 192 C372 186 364 190 362 196" fill="none" stroke="#101C32" stroke-width="8" stroke-linecap="round"/>
+  <rect x="116" y="232" width="146" height="98" rx="26" fill="#FFFFFF" fill-opacity="0.4" stroke="#071D3D" stroke-width="11"/>
+  <rect x="328" y="232" width="146" height="98" rx="26" fill="#FFFFFF" fill-opacity="0.4" stroke="#071D3D" stroke-width="11"/>
+  <path d="M262 262 Q295 248 328 262" fill="none" stroke="#071D3D" stroke-width="10" stroke-linecap="round"/>
+  <!-- Specular highlights -->
+  <path d="M138 248 L178 248 L148 308 L128 308 Z" fill="#FFFFFF" opacity="0.5"/>
+  <path d="M350 248 L390 248 L360 308 L340 308 Z" fill="#FFFFFF" opacity="0.5"/>
+  <circle cx="128" cy="252" r="3" fill="#0866B5"/>
+  <circle cx="462" cy="252" r="3" fill="#0866B5"/>
+</svg>
+

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DCEEFF"/>
+      <stop offset="100%" stop-color="#F7FBFF"/>
+    </linearGradient>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#071D3D" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#071D3D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="blueGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0866B5"/>
+      <stop offset="100%" stop-color="#071D3D"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <ellipse cx="300" cy="355" rx="205" ry="26" fill="url(#sh)"/>
+  <path d="M110 190 L205 148" fill="none" stroke="#071D3D" stroke-width="10" stroke-linecap="round"/>
+  <path d="M490 190 L395 148" fill="none" stroke="#071D3D" stroke-width="10" stroke-linecap="round"/>
+  <rect x="112" y="166" width="158" height="122" rx="22" fill="url(#blueGrad)" stroke="#071D3D" stroke-width="13"/>
+  <rect x="330" y="166" width="158" height="122" rx="22" fill="url(#blueGrad)" stroke="#071D3D" stroke-width="13"/>
+  <rect x="270" y="182" width="60" height="18" rx="6" fill="#071D3D"/>
+  <path d="M138 184 L178 184 L148 266 L128 266 Z" fill="#FFFFFF" opacity="0.24"/>
+  <path d="M356 184 L396 184 L366 266 L346 266 Z" fill="#FFFFFF" opacity="0.24"/>
+</svg>
+

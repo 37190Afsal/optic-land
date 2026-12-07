@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 112" width="360" height="112" role="img" aria-label="OpticLand Vision Care Specialist Opticals">
+  <defs>
+    <style>
+      .kn-text { font-family: 'Noto Sans Kannada', 'Nirmala UI', 'Tunga', sans-serif; font-size: 13px; font-weight: 700; fill: #EAF4FF; }
+      .tic-text { font-family: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 40px; font-weight: 700; fill: #FFFFFF; letter-spacing: -0.5px; }
+      .land-text { font-family: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 40px; font-weight: 400; fill: #58B0FF; letter-spacing: -0.5px; }
+      .vcs-text { font-family: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #071D3D; letter-spacing: 3.1px; }
+      .opt-text { font-family: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #EAF4FF; letter-spacing: 3.2px; }
+    </style>
+  </defs>
+
+  <!-- Kannada brand text above logo -->
+  <text x="16" y="16" class="kn-text">ಆಪ್ಟಿಕ್ ಲ್ಯಾಂಡ್</text>
+
+  <!-- Iconic 'op' eyeglasses motif -->
+  <g transform="translate(8, 22)">
+    <line x1="2" y1="26" x2="10" y2="24" stroke="#58B0FF" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="23" cy="24" r="13.5" fill="none" stroke="#58B0FF" stroke-width="5.2"/>
+    <path d="M 35 19 Q 43 14 51 19" fill="none" stroke="#58B0FF" stroke-width="3.2" stroke-linecap="round"/>
+    <rect x="46.5" y="13" width="5" height="39" fill="#FFFFFF" rx="1"/>
+    <circle cx="62" cy="24" r="13.5" fill="none" stroke="#58B0FF" stroke-width="5.2"/>
+    <line x1="75" y1="24" x2="83" y2="26" stroke="#58B0FF" stroke-width="3.2" stroke-linecap="round"/>
+  </g>
+
+  <text x="95" y="59" class="tic-text">tic</text>
+  <text x="150" y="59" class="land-text">land</text>
+
+  <rect x="16" y="72" width="38" height="19" fill="#FFFFFF" rx="1"/>
+  <rect x="57" y="72" width="286" height="19" fill="#FFFFFF" rx="1"/>
+  <text x="200" y="85.5" text-anchor="middle" class="vcs-text">VISION CARE SPECIALIST</text>
+
+  <line x1="26" y1="102" x2="106" y2="102" stroke="#58B0FF" stroke-width="1.6"/>
+  <text x="186" y="106" text-anchor="middle" class="opt-text">OPTICALS</text>
+  <line x1="264" y1="102" x2="340" y2="102" stroke="#58B0FF" stroke-width="1.6"/>
+</svg>
+

@@ -1,0 +1,301 @@
+/* ==========================================================================
+   OPTICLAND - Responsive Tablet & Mobile Stylesheet
+   Reproduces Mobile Reference (media_1796554341768_b70e1815.jpg) cleanly.
+   ========================================================================== */
+
+@media (max-width: 1120px) {
+  .discover-layout,
+  .services-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .services-cards-row {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .sunglasses-banner {
+    grid-template-columns: 1.05fr 1fr;
+    padding: 24px;
+  }
+
+  .sunglasses-banner-spacer { display: none; }
+  .sunglasses-style-list { justify-self: end; }
+
+  .about-card { grid-template-columns: 1fr 1fr; }
+
+  .about-why {
+    grid-column: 1 / -1;
+    border-left: none;
+    border-top: 1px solid var(--border-color);
+    padding-left: 0;
+    padding-top: 18px;
+    padding-right: 0;
+  }
+
+  .about-eye-graphic { display: none; }
+
+  .contact-strip { grid-template-columns: 1fr; }
+  .contact-strip-cta { border-radius: 0; }
+
+  .contact-strip-social {
+    border-top: 1px solid var(--border-color);
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .products-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 960px) {
+  .container { padding: 0 18px; }
+  .navbar { min-height: 66px; }
+  .brand-logo img { height: 44px; }
+
+  .nav-links,
+  .nav-actions .nav-search,
+  .nav-quick-icon {
+    display: none;
+  }
+
+  .mobile-menu-btn { display: inline-flex; }
+
+  /* Mobile/Tablet Compact 2-Column Hero matching Mobile Reference */
+  .hero-section { padding: 20px 0 38px; }
+
+  .hero-circle-bg {
+    width: 390px;
+    height: 390px;
+    top: -60px;
+    right: -60px;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1.02fr 0.98fr;
+    text-align: left;
+    gap: 14px;
+    align-items: center;
+  }
+
+  .hero-title { font-size: 1.48rem; margin-bottom: 8px; }
+  .hero-title .brand-split-optic { font-size: 2.35rem; }
+  .hero-subtitle { font-size: 0.78rem; margin-bottom: 14px; }
+  .hero-buttons { gap: 8px; }
+  .hero-buttons .btn { padding: 8px 14px; font-size: 0.78rem; }
+
+  .style-vision-script {
+    top: -10px;
+    right: 14px;
+    font-size: 1.45rem;
+  }
+
+  /* Compact 4-column horizontal Features Strip on mobile/tablet */
+  .features-section { margin-top: -20px; margin-bottom: 16px; }
+
+  .features-bar {
+    grid-template-columns: repeat(4, 1fr);
+    padding: 10px 4px;
+  }
+
+  .feature-item {
+    padding: 4px 6px;
+    gap: 6px;
+  }
+
+  .feature-item:nth-child(5) { display: none; }
+  .feature-item:nth-child(4) { border-right: none; }
+  .feature-label { font-size: 0.72rem; }
+
+  /* Centered Mobile Section Headings with Side Lines */
+  .desktop-section-intro { display: none; }
+  .mobile-section-heading { display: block; }
+
+  /* 2x2 Frames Category Cards matching Mobile Reference */
+  .category-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .category-card-body {
+    text-align: center;
+    padding: 8px 12px 12px;
+  }
+
+  .category-card-title { display: none; }
+  .cat-label-desktop { display: none; }
+  .cat-label-mobile { display: inline; }
+  .category-card-link {
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: var(--text-main);
+  }
+
+  /* Sunglasses Banner Compact Mobile View */
+  .sunglasses-banner {
+    grid-template-columns: 1fr;
+    min-height: 175px;
+    padding: 20px;
+  }
+
+  .sunglasses-style-list { display: none; }
+
+  /* Services 3x2 Grid matching Mobile Reference */
+  .services-cards-row {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  .service-card {
+    background: var(--bg-surface);
+    padding: 14px 10px;
+  }
+
+  .service-card p { display: none; }
+  .service-card h3 { font-size: 0.8rem; margin-bottom: 0; }
+
+  /* About 3-column compact row on tablet -> stacked on phone */
+  .about-card {
+    grid-template-columns: 0.85fr 1.15fr 1fr;
+    gap: 16px;
+    padding: 18px;
+  }
+
+  .about-why {
+    grid-column: auto;
+    border-left: 1px solid var(--border-color);
+    border-top: none;
+    padding-left: 16px;
+    padding-top: 0;
+  }
+
+  /* Unified Soft-Blue Get In Touch Card on Mobile/Tablet */
+  .desktop-contact-wrap { display: none; }
+
+  .mobile-contact-unified {
+    display: grid;
+    grid-template-columns: 0.9fr 1.2fr;
+    gap: 18px;
+    background: linear-gradient(135deg, #DCEEFF 0%, #EAF4FF 100%);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 20px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  [data-theme="dark"] .mobile-contact-unified {
+    background: linear-gradient(135deg, #0E2344 0%, #132F59 100%);
+  }
+
+  .mobile-contact-info h2 {
+    font-size: 1.28rem;
+    font-weight: 800;
+    color: var(--dark-navy);
+    margin-bottom: 4px;
+  }
+
+  [data-theme="dark"] .mobile-contact-info h2 { color: #FFFFFF; }
+
+  .mobile-contact-info > p {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-bottom: 12px;
+  }
+
+  .mobile-contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 14px;
+    font-size: 0.8rem;
+    color: var(--text-main);
+  }
+
+  .mobile-contact-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .mobile-contact-row svg {
+    color: var(--primary-blue);
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  [data-theme="dark"] .mobile-contact-row svg { color: #63B3FF; }
+
+  .mobile-contact-form .form-control {
+    background-color: var(--bg-surface);
+    padding: 9px 11px;
+    font-size: 0.84rem;
+  }
+
+  .mobile-contact-form textarea.form-control { min-height: 76px; }
+  .mobile-contact-form .form-group { margin-bottom: 9px; }
+  .mobile-contact-form .form-grid { gap: 9px; }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 18px;
+    padding: 30px 0 22px;
+  }
+
+  .footer-visit-col { display: none; }
+}
+
+@media (max-width: 640px) {
+  .container { padding: 0 14px; }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-content { max-width: 100%; }
+  .hero-buttons { justify-content: center; }
+
+  .style-vision-script {
+    position: static;
+    transform: rotate(-4deg);
+    margin-bottom: 6px;
+  }
+
+  .features-bar {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+  .feature-item {
+    border-right: none;
+    justify-content: flex-start;
+    background-color: var(--bg-soft-panel);
+    border-radius: 10px;
+    padding: 8px 10px;
+  }
+
+  .services-cards-row { grid-template-columns: repeat(2, 1fr); }
+
+  .about-card { grid-template-columns: 1fr; }
+
+  .about-why {
+    border-left: none;
+    border-top: 1px solid var(--border-color);
+    padding-left: 0;
+    padding-top: 14px;
+  }
+
+  .mobile-contact-unified {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+
+  .mobile-contact-form .form-grid { grid-template-columns: 1fr; }
+
+  .products-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .product-modal-grid { grid-template-columns: 1fr; }
+
+  .footer-grid { grid-template-columns: 1fr; gap: 20px; }
+}
+
+@media (max-width: 440px) {
+  .products-grid { grid-template-columns: 1fr; }
+}
