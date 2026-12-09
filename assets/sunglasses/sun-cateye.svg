@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DCEEFF"/>
+      <stop offset="100%" stop-color="#F7FBFF"/>
+    </linearGradient>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#071D3D" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#071D3D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="catLens" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#355586"/>
+      <stop offset="100%" stop-color="#101C32"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <ellipse cx="300" cy="355" rx="200" ry="24" fill="url(#sh)"/>
+  <path d="M100 172 L202 146" fill="none" stroke="#0866B5" stroke-width="8" stroke-linecap="round"/>
+  <path d="M500 172 L398 146" fill="none" stroke="#0866B5" stroke-width="8" stroke-linecap="round"/>
+  <!-- Cat-Eye Wings -->
+  <path d="M96 164 C146 168 228 176 268 198 C264 252 228 282 182 282 C132 282 108 234 96 164 Z" fill="url(#catLens)" stroke="#071D3D" stroke-width="11" stroke-linejoin="round"/>
+  <path d="M504 164 C454 168 372 176 332 198 C336 252 372 282 418 282 C468 282 492 234 504 164 Z" fill="url(#catLens)" stroke="#071D3D" stroke-width="11" stroke-linejoin="round"/>
+  <path d="M268 198 Q300 184 332 198" fill="none" stroke="#071D3D" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="116" cy="176" r="4" fill="#58B0FF"/>
+  <circle cx="484" cy="176" r="4" fill="#58B0FF"/>
+  <path d="M138 190 L172 194 L148 258 L128 250 Z" fill="#FFFFFF" opacity="0.22"/>
+  <path d="M366 196 L400 192 L376 256 L356 252 Z" fill="#FFFFFF" opacity="0.22"/>
+</svg>
+

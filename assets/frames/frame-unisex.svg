@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DCEEFF"/>
+      <stop offset="100%" stop-color="#F7FBFF"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#071D3D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#071D3D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8FA4BE"/>
+      <stop offset="50%" stop-color="#E2ECF7"/>
+      <stop offset="100%" stop-color="#4A5F7A"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="45%" stop-color="#EAF4FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#89BBE8" stop-opacity="0.28"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <ellipse cx="300" cy="355" rx="200" ry="26" fill="url(#shadow)"/>
+  <!-- Temple arms -->
+  <path d="M122 205 L205 162 C214 157 222 162 225 170" fill="none" stroke="url(#metal)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M478 205 L408 164 C398 158 390 164 388 172" fill="none" stroke="url(#metal)" stroke-width="5" stroke-linecap="round"/>
+  <!-- Left lens & rim -->
+  <path d="M122 205 C120 174 146 158 188 158 C230 158 256 174 256 208 C256 244 226 268 188 268 C150 268 124 244 122 205 Z" fill="url(#lens)" stroke="url(#metal)" stroke-width="6.5"/>
+  <!-- Right lens & rim -->
+  <path d="M344 208 C344 174 370 158 412 158 C454 158 480 174 478 205 C476 244 450 268 412 268 C374 268 344 244 344 208 Z" fill="url(#lens)" stroke="url(#metal)" stroke-width="6.5"/>
+  <!-- Double bridge -->
+  <path d="M254 192 Q300 178 346 192" fill="none" stroke="url(#metal)" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M252 174 Q300 166 348 174" fill="none" stroke="url(#metal)" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Lens glare -->
+  <path d="M148 180 L175 172 L154 224 L138 220 Z" fill="#FFFFFF" opacity="0.45"/>
+  <path d="M370 180 L397 172 L376 224 L360 220 Z" fill="#FFFFFF" opacity="0.45"/>
+</svg>
+
