@@ -144,13 +144,30 @@
     gap: 10px;
   }
 
-  .service-card {
+  .services-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .services-cards-row .service-card {
     background: var(--bg-surface);
     padding: 14px 10px;
   }
 
-  .service-card p { display: none; }
-  .service-card h3 { font-size: 0.8rem; margin-bottom: 0; }
+  .services-cards-row .service-card p { display: none; }
+  .services-cards-row .service-card h3 { font-size: 0.8rem; margin-bottom: 0; }
+
+  .services-cta-banner {
+    grid-template-columns: 1fr;
+  }
+
+  .services-cta-actions {
+    justify-content: flex-start;
+    padding: 18px 20px;
+  }
+
+  .contact-main-grid {
+    grid-template-columns: 1fr;
+  }
 
   /* About 3-column compact row on tablet -> stacked on phone */
   .about-card {
@@ -234,16 +251,39 @@
   .mobile-contact-form .form-grid { gap: 9px; }
 
   .footer-grid {
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 18px;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
     padding: 30px 0 22px;
   }
 
-  .footer-visit-col { display: none; }
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-details-card,
+  .contact-form-card {
+    padding: 20px 18px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mobile-contact-unified {
+    grid-template-columns: 1fr;
+    padding: 18px;
+  }
+
+  .mobile-contact-form .form-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 640px) {
   .container { padding: 0 14px; }
+  .brand-logo img { height: 40px; }
 
   .hero-grid {
     grid-template-columns: 1fr;
@@ -273,6 +313,7 @@
   }
 
   .services-cards-row { grid-template-columns: repeat(2, 1fr); }
+  .services-cards-grid { grid-template-columns: 1fr; }
 
   .about-card { grid-template-columns: 1fr; }
 
@@ -283,19 +324,14 @@
     padding-top: 14px;
   }
 
-  .mobile-contact-unified {
-    grid-template-columns: 1fr;
-    padding: 16px;
-  }
-
-  .mobile-contact-form .form-grid { grid-template-columns: 1fr; }
-
   .products-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
   .product-modal-grid { grid-template-columns: 1fr; }
+  .catalog-search-wrap { min-width: 0; width: 100%; max-width: 100%; }
 
-  .footer-grid { grid-template-columns: 1fr; gap: 20px; }
+  .footer-grid { grid-template-columns: 1fr; gap: 18px; }
 }
 
 @media (max-width: 440px) {
   .products-grid { grid-template-columns: 1fr; }
+  .contact-numbers-list { grid-template-columns: 1fr; }
 }

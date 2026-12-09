@@ -1097,6 +1097,37 @@ ul { list-style: none; }
   align-items: stretch;
 }
 
+.contact-main-grid > *,
+.contact-strip > *,
+.services-cta-banner > *,
+.about-card > *,
+.discover-layout > *,
+.services-layout > * {
+  min-width: 0;
+}
+
+.services-cta-banner {
+  margin-top: 36px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: stretch;
+}
+
+.services-cta-actions {
+  background-color: var(--light-blue);
+  padding: 24px 32px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
 .contact-details-card,
 .contact-form-card {
   background-color: var(--bg-surface);
@@ -1406,8 +1437,8 @@ textarea.form-control { resize: vertical; min-height: 104px; }
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.1fr 1.15fr 1fr 1.15fr;
-  gap: 28px;
+  grid-template-columns: 1.1fr 1fr 1.35fr;
+  gap: 32px;
   padding: 40px 0 32px;
   position: relative;
   z-index: 1;
