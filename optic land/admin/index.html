@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OpticLand Admin</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="stylesheet" href="../css/admin.css" />
+</head>
+<body>
+  <div class="auth-loading-gate">
+    <div class="spinner"></div>
+    <span>Checking admin session...</span>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../js/config.js"></script>
+  <script src="../js/supabase.js"></script>
+  <script>
+    (async function () {
+      const client = window.OpticSupabase && window.OpticSupabase.getClient();
+      if (!client) {
+        window.location.replace('login.html');
+        return;
+      }
+      const { data: { session } } = await client.auth.getSession();
+      if (session) {
+        window.location.replace('dashboard.html');
+      } else {
+        window.location.replace('login.html');
+      }
+    })();
+  </script>
+</body>
+</html>
+

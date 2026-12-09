@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OpticLand | Vision Care Specialist Opticals — Bellare, Sullia</title>
+  <meta name="description" content="Welcome to OpticLand — Premium Eyewear, Prescription Glasses, Stylish Sunglasses & Expert Eye Care Services at Devi Heights, Main Road Bellare, Sullia TQ." />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Noto+Sans+Kannada:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <!-- Sticky Navigation Bar -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar" aria-label="Main navigation">
+        <a href="index.html" class="brand-logo" aria-label="OpticLand Home">
+          <img src="assets/logo/opticland-logo.svg" alt="OpticLand Vision Care Specialist Opticals" class="logo-light-only" />
+          <img src="assets/logo/opticland-logo-white.svg" alt="OpticLand Vision Care Specialist Opticals" class="logo-dark-only" />
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="frames.html" class="nav-link">Frames</a></li>
+          <li><a href="sunglasses.html" class="nav-link">Sunglasses</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <form class="nav-search" data-nav-search role="search">
+            <input type="search" placeholder="Search frames..." aria-label="Search frames" />
+            <button type="submit" aria-label="Submit search">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </button>
+          </form>
+
+          <a href="tel:9535500007" class="nav-quick-icon call" data-setting-tel-btn="phone" aria-label="Call OpticLand" title="Call 9535500007">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </a>
+
+          <a href="https://wa.me/919535500007" target="_blank" rel="noopener noreferrer" class="nav-quick-icon whatsapp" data-social="whatsapp" aria-label="WhatsApp OpticLand" title="Chat on WhatsApp">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </a>
+
+          <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle dark or light mode" title="Toggle Dark/Light Mode">
+            <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          </button>
+
+          <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+
+    <!-- Mobile Navigation Drawer (includes mobile search cleanly) -->
+    <div class="mobile-nav-drawer" id="mobileNavDrawer">
+      <div class="mobile-drawer-search">
+        <form class="nav-search" data-nav-search role="search">
+          <input type="search" placeholder="Search frames..." aria-label="Search frames on mobile" />
+          <button type="submit" aria-label="Submit search">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </button>
+        </form>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="frames.html">Frames</a></li>
+        <li><a href="sunglasses.html">Sunglasses</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-circle-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">SEE BETTER. LIVE BRIGHTER.</span>
+          <h1 class="hero-title">
+            Welcome to
+            <span class="brand-split-optic">Optic<span class="brand-split-land">Land</span></span>
+          </h1>
+          <p class="hero-subtitle">Premium Eyewear &bull; Advanced Eye Care &bull; Stylish You</p>
+          <div class="hero-buttons">
+            <a href="frames.html" class="btn btn-primary">
+              Explore Frames
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="#frames-collection" class="btn btn-outline">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8" fill="currentColor"/></svg>
+              Discover More
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="style-vision-script">Style<br />Your Vision</div>
+          <div class="hero-image-seamless">
+            <img src="assets/banners/hero-glasses.jpg" alt="Premium black optical eyeglasses frame on pedestal at OpticLand" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Strip -->
+    <section class="features-section" aria-label="Store highlights">
+      <div class="container">
+        <div class="features-bar">
+          <div class="feature-item">
+            <div class="feature-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="15" r="4"/><circle cx="18" cy="15" r="4"/><path d="M14 15a2 2 0 0 0-4 0"/><path d="M2.5 13 5 7c.7-1.3 1.4-2 3-2"/><path d="M21.5 13 19 7c-.7-1.3-1.5-2-3-2"/></svg>
+            </div>
+            <span class="feature-label">Premium<br />Frames</span>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="#071D3D" stroke="#FFFFFF" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/></svg>
+            </div>
+            <span class="feature-label">UV Protection<br />Lenses</span>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 18 3 22 9 12 21 2 9 6 3"/><line x1="2" y1="9" x2="22" y2="9"/><polyline points="12 3 8 9 12 21 16 9 12 3"/></svg>
+            </div>
+            <span class="feature-label">Latest Styles<br />&amp; Trends</span>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg>
+            </div>
+            <span class="feature-label">Expert Eye Care<br />Services</span>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="#0866B5"><path d="M12 2l2.4 1.8 3-.3 1 2.8 2.6 1.5-.3 3 1.8 2.4-1.8 2.4.3 3-2.6 1.5-1 2.8-3-.3L12 22l-2.4-1.8-3 .3-1-2.8L3 16.2l.3-3L1.5 10.8 3.3 8.4 3 5.4l2.6-1.5 1-2.8 3 .3L12 2z"/><path d="m9 12 2 2 4-4" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="feature-label">Trusted Quality</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Frames Collection Section -->
+    <section class="section-block" id="frames-collection">
+      <div class="container">
+        <div class="mobile-section-heading">
+          <div class="mobile-heading-row"><h2>Frames for Every Style</h2></div>
+          <p>From classic to contemporary, find the perfect frame that matches your personality.</p>
+        </div>
+
+        <div class="discover-layout">
+          <div class="desktop-section-intro">
+            <span class="eyebrow">DISCOVER</span>
+            <h2 class="section-heading">Frames for<br />Every Style</h2>
+            <p class="section-desc">From classic to contemporary, find the perfect frame that matches your personality.</p>
+            <a href="frames.html" class="btn btn-navy btn-sm">
+              Browse Frames
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+
+          <div class="category-cards-grid" id="homeCategoryGrid">
+            <a href="frames.html?category=Men" class="category-card" data-category="Men">
+              <div class="category-card-img">
+                <img src="assets/frames/frame-men.jpg" alt="Men optical frames" data-cat-img="Men" />
+              </div>
+              <div class="category-card-body">
+                <h3 class="category-card-title">Men</h3>
+                <span class="category-card-link">
+                  <span class="cat-label-desktop" data-cat-sub="Men">Classic &amp; Modern &rarr;</span>
+                  <span class="cat-label-mobile">Men &rarr;</span>
+                </span>
+              </div>
+            </a>
+
+            <a href="frames.html?category=Women" class="category-card" data-category="Women">
+              <div class="category-card-img">
+                <img src="assets/frames/frame-women.jpg" alt="Women optical frames" data-cat-img="Women" />
+              </div>
+              <div class="category-card-body">
+                <h3 class="category-card-title">Women</h3>
+                <span class="category-card-link">
+                  <span class="cat-label-desktop" data-cat-sub="Women">Elegant &amp; Trendy &rarr;</span>
+                  <span class="cat-label-mobile">Women &rarr;</span>
+                </span>
+              </div>
+            </a>
+
+            <a href="frames.html?category=Kids" class="category-card" data-category="Kids">
+              <div class="category-card-img">
+                <img src="assets/frames/frame-kids.jpg" alt="Kids optical frames" data-cat-img="Kids" />
+              </div>
+              <div class="category-card-body">
+                <h3 class="category-card-title">Kids</h3>
+                <span class="category-card-link">
+                  <span class="cat-label-desktop" data-cat-sub="Kids">Fun &amp; Comfortable &rarr;</span>
+                  <span class="cat-label-mobile">Kids &rarr;</span>
+                </span>
+              </div>
+            </a>
+
+            <a href="frames.html?category=Unisex" class="category-card" data-category="Unisex">
+              <div class="category-card-img">
+                <img src="assets/frames/frame-unisex.svg" alt="Unisex optical frames" data-cat-img="Unisex" />
+              </div>
+              <div class="category-card-body">
+                <h3 class="category-card-title">Unisex</h3>
+                <span class="category-card-link">
+                  <span class="cat-label-desktop" data-cat-sub="Unisex">For Everyone &rarr;</span>
+                  <span class="cat-label-mobile">Unisex &rarr;</span>
+                </span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sunglasses Promotional Banner -->
+    <section class="section-block" aria-label="Sunglasses collection">
+      <div class="container">
+        <div class="sunglasses-banner">
+          <img src="assets/banners/sunglasses-banner.jpg" alt="Stylish UV-protected sunglasses" class="sunglasses-banner-bg" />
+          <div class="sunglasses-banner-overlay" aria-hidden="true"></div>
+
+          <div class="sunglasses-banner-content">
+            <span class="eyebrow">SUNGLASSES</span>
+            <h2>Step Out in Style</h2>
+            <p>Protect your eyes. Elevate your look.</p>
+            <a href="sunglasses.html" class="btn btn-navy btn-sm">
+              Explore Sunglasses
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+
+          <div class="sunglasses-banner-spacer" aria-hidden="true">
+            <div class="banner-dots">
+              <span></span><span class="active"></span><span></span><span></span>
+            </div>
+          </div>
+
+          <div class="sunglasses-style-list">
+            <a href="sunglasses.html?category=Aviator" class="sunglass-style-pill">
+              <svg width="24" height="15" viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M1 4h11l-1.5 7.5a3.5 3.5 0 0 1-6.8 0L2 5"/><path d="M27 4H16l1.5 7.5a3.5 3.5 0 0 0 6.8 0L26 5"/><path d="M12 4h4"/></svg>
+              <span>Aviator</span>
+            </a>
+            <a href="sunglasses.html?category=Wayfarer" class="sunglass-style-pill">
+              <svg width="24" height="15" viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="9" height="8" rx="2"/><rect x="17" y="4" width="9" height="8" rx="2"/><path d="M11 6h6"/></svg>
+              <span>Wayfarer</span>
+            </a>
+            <a href="sunglasses.html?category=Round" class="sunglass-style-pill">
+              <svg width="24" height="15" viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="7" cy="8" r="4.5"/><circle cx="21" cy="8" r="4.5"/><path d="M11.5 8h5"/></svg>
+              <span>Round</span>
+            </a>
+            <a href="sunglasses.html?category=Square" class="sunglass-style-pill">
+              <svg width="24" height="15" viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="9.5" height="9.5" rx="1.5"/><rect x="16.5" y="3" width="9.5" height="9.5" rx="1.5"/><path d="M11.5 7h5"/></svg>
+              <span>Square</span>
+            </a>
+            <a href="sunglasses.html?category=Cat-Eye" class="sunglass-style-pill">
+              <svg width="24" height="15" viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M1.5 4.5C5 5 9 6 11.5 7.5c-.5 3.5-3 5-5.5 5s-4-2.5-4.5-8z"/><path d="M26.5 4.5C23 5 19 6 16.5 7.5c.5 3.5 3 5 5.5 5s4-2.5 4.5-8z"/><path d="M11.5 7.5h5"/></svg>
+              <span>Cat-Eye</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section-block" id="services-section">
+      <div class="container">
+        <div class="mobile-section-heading">
+          <div class="mobile-heading-row"><h2>Complete Eye Care Services</h2></div>
+        </div>
+
+        <div class="services-layout">
+          <div class="desktop-section-intro">
+            <span class="eyebrow">OUR SERVICES</span>
+            <h2 class="section-heading">Complete<br />Eye Care Services</h2>
+            <p class="section-desc">More than just glasses &mdash; we provide attentive eye care and precision eyewear for you and your family.</p>
+            <a href="services.html" class="btn btn-outline btn-sm">
+              Explore Services
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+
+          <div class="services-cards-row" id="homeServicesGrid">
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section-block" id="about-section">
+      <div class="container">
+        <div class="about-card">
+          <div class="about-photo">
+            <img src="assets/banners/about-glasses.svg" alt="Eyeglasses showcased on white marble table at OpticLand" />
+          </div>
+
+          <div class="about-middle">
+            <span class="eyebrow">ABOUT OPTICLAND</span>
+            <h2>More Than Just Glasses</h2>
+            <p>At OpticLand, we believe clear vision leads to a better life. Our mission is to provide high-quality eyewear and professional eye care with comfort and style.</p>
+            <a href="about.html" class="btn btn-primary btn-sm">
+              Know More
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+
+          <div class="about-why">
+            <div class="about-why-title">Why Choose Us</div>
+            <ul class="why-list">
+              <li><span class="why-check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Premium Quality Eyewear</li>
+              <li><span class="why-check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Expert Eye Care</li>
+              <li><span class="why-check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Stylish &amp; Trendy Frames</li>
+              <li><span class="why-check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Affordable Prices</li>
+              <li><span class="why-check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>Customer Satisfaction</li>
+            </ul>
+
+            <svg class="about-eye-graphic" viewBox="0 0 140 90" aria-hidden="true">
+              <path d="M6 45 C32 10 108 10 134 45 C108 80 32 80 6 45 Z" fill="#FFFFFF" stroke="#0866B5" stroke-width="5"/>
+              <circle cx="70" cy="45" r="24" fill="#0866B5"/>
+              <circle cx="70" cy="45" r="10.5" fill="#071D3D"/>
+              <circle cx="78" cy="37" r="4.5" fill="#FFFFFF"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section: Desktop Strip + Form, Mobile/Tablet Unified Soft-Blue Card -->
+    <section class="section-block" id="contact-section">
+      <div class="container">
+        <!-- Desktop View -->
+        <div class="desktop-contact-wrap">
+          <div class="contact-strip">
+            <div class="contact-strip-cta">
+              <h2>Get in Touch</h2>
+              <p>Have any questions? We're here to help!</p>
+              <a href="#homeContactFormCard" class="btn btn-white btn-sm">Contact Us &rarr;</a>
+              <svg class="contact-cta-glasses-art" viewBox="0 0 180 70" fill="none" stroke="#FFFFFF" stroke-width="4" aria-hidden="true">
+                <rect x="12" y="16" width="60" height="40" rx="12"/>
+                <rect x="108" y="16" width="60" height="40" rx="12"/>
+                <path d="M72 30 Q90 22 108 30"/>
+              </svg>
+            </div>
+
+            <div class="contact-strip-info">
+              <div class="contact-info-item">
+                <div class="contact-info-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div>
+                  <strong>+91 <span data-setting="phone">9535500007</span></strong>
+                  <span>Helpline: <a href="tel:7022597072" data-setting-tel="helpline">7022597072</a></span>
+                </div>
+              </div>
+
+              <div class="contact-info-item">
+                <div class="contact-info-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+                </div>
+                <div>
+                  <strong>Bellare, Sullia TQ</strong>
+                  <span data-setting="address">Devi Heights, Ammu Rai Complex, Main Road Bellare, Sullia TQ &ndash; 574212</span>
+                </div>
+              </div>
+
+              <div class="contact-info-item">
+                <div class="contact-info-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                </div>
+                <div>
+                  <strong><a href="mailto:hello@opticland.in" data-setting-email="email">hello@opticland.in</a></strong>
+                  <span>Email Us</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-strip-social">
+              <h3>Follow Us</h3>
+              <div class="social-icons-row">
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" data-social="instagram" aria-label="Instagram">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                </a>
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" data-social="facebook" aria-label="Facebook">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                </a>
+                <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" data-social="youtube" aria-label="YouTube">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+                </a>
+                <a href="https://wa.me/919535500007" target="_blank" rel="noopener noreferrer" class="social-icon-btn" data-social="whatsapp" aria-label="WhatsApp">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-main-grid" id="homeContactFormCard">
+            <div class="contact-details-card">
+              <span class="eyebrow eyebrow-blue">VISIT OUR SHOWROOM</span>
+              <h3 data-setting="shop_name">OpticLand</h3>
+              <p class="section-desc" style="margin-bottom:10px;">Drop by our optical showroom in Bellare for personalized frame styling and eye testing.</p>
+
+              <div class="contact-address-box">
+                <strong style="display:block; margin-bottom:5px; color:var(--primary-blue);">Store Address</strong>
+                <p>
+                  Devi Heights,<br />
+                  Ammu Rai Complex,<br />
+                  Main Road Bellare,<br />
+                  Sullia TQ &ndash; 574212.
+                </p>
+              </div>
+
+              <div class="contact-numbers-list">
+                <div class="contact-number-pill">
+                  <small>Main Contact</small>
+                  <a href="tel:9535500007" data-setting-tel="phone">9535500007</a>
+                </div>
+                <div class="contact-number-pill">
+                  <small>Helpline</small>
+                  <a href="tel:7022597072" data-setting-tel="helpline">7022597072</a>
+                </div>
+              </div>
+
+              <div class="contact-action-buttons">
+                <a href="tel:9535500007" class="btn btn-primary btn-sm" data-setting-tel-btn="phone">Call Us</a>
+                <a href="https://wa.me/919535500007" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm" data-social="whatsapp">WhatsApp</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Devi+Heights+Ammu+Rai+Complex+Main+Road+Bellare+Sullia+574212" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Google Maps Directions</a>
+              </div>
+            </div>
+
+            <div class="contact-form-card">
+              <span class="eyebrow eyebrow-blue">SEND A MESSAGE</span>
+              <h3>Ask About Frames or Services</h3>
+              <p class="section-desc" style="margin-bottom:16px;">Send us a quick inquiry and our team will reach out to assist you.</p>
+
+              <form class="contact-submit-form" data-contact-form>
+                <div class="form-grid">
+                  <div class="form-group">
+                    <label for="homeName">Customer Name *</label>
+                    <input type="text" id="homeName" name="customer_name" class="form-control" placeholder="Enter your full name" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="homePhone">Phone Number *</label>
+                    <input type="tel" id="homePhone" name="phone" class="form-control" placeholder="e.g. 9535500007" required />
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="homeEmail">Email Address</label>
+                  <input type="email" id="homeEmail" name="email" class="form-control" placeholder="you@example.com" />
+                </div>
+                <div class="form-group">
+                  <label for="homeMessage">Message *</label>
+                  <textarea id="homeMessage" name="message" class="form-control" placeholder="Tell us what frames, sunglasses, or service you are looking for..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-sm">Send Message &rarr;</button>
+                <div class="form-alert" role="status" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mobile / Tablet Unified Soft-Blue Get In Touch + Form Card (Matches Mobile Reference) -->
+        <div class="mobile-contact-unified">
+          <div class="mobile-contact-info">
+            <h2>Get in Touch</h2>
+            <p>Have any questions? We're here to help!</p>
+
+            <div class="mobile-contact-details">
+              <div class="mobile-contact-row">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <div>
+                  <a href="tel:9535500007" data-setting-tel="phone" style="font-weight:700;">9535500007</a>
+                  <span style="display:block; font-size:0.74rem; color:var(--text-muted);">Helpline: <a href="tel:7022597072" data-setting-tel="helpline">7022597072</a></span>
+                </div>
+              </div>
+
+              <div class="mobile-contact-row">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+                <span data-setting="address">Devi Heights, Ammu Rai Complex, Main Road Bellare, Sullia TQ &ndash; 574212</span>
+              </div>
+
+              <div class="mobile-contact-row">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                <a href="mailto:hello@opticland.in" data-setting-email="email">hello@opticland.in</a>
+              </div>
+            </div>
+
+            <div class="contact-action-buttons" style="margin-bottom:12px;">
+              <a href="tel:9535500007" class="btn btn-primary btn-sm" data-setting-tel-btn="phone" style="padding:7px 13px; font-size:0.78rem;">Call Us</a>
+              <a href="https://wa.me/919535500007" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm" data-social="whatsapp" style="padding:7px 13px; font-size:0.78rem;">WhatsApp</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Devi+Heights+Ammu+Rai+Complex+Main+Road+Bellare+Sullia+574212" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" style="padding:7px 13px; font-size:0.78rem;">Directions</a>
+            </div>
+
+            <div class="social-icons-row">
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" data-social="instagram" aria-label="Instagram">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/></svg>
+              </a>
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" data-social="facebook" aria-label="Facebook">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              </a>
+              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" data-social="youtube" aria-label="YouTube">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/></svg>
+              </a>
+              <a href="https://wa.me/919535500007" target="_blank" rel="noopener noreferrer" class="social-icon-btn" data-social="whatsapp" aria-label="WhatsApp">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <form class="mobile-contact-form" data-contact-form>
+            <div class="form-grid">
+              <div class="form-group">
+                <input type="text" name="customer_name" class="form-control" placeholder="Customer Name *" aria-label="Customer Name" required />
+              </div>
+              <div class="form-group">
+                <input type="tel" name="phone" class="form-control" placeholder="Phone Number *" aria-label="Phone Number" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <input type="email" name="email" class="form-control" placeholder="Email Address" aria-label="Email Address" />
+            </div>
+            <div class="form-group">
+              <textarea name="message" class="form-control" placeholder="Message *" aria-label="Message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-navy btn-sm" style="width:100%;">Send Message &rarr;</button>
+            <div class="form-alert" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Dark Navy Footer with Curved Bottom Blue Wave -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/logo/opticland-logo-white.svg" alt="OpticLand Logo" />
+          <p>See Better. Live Brighter.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <div class="footer-links-2col">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="frames.html">Frames</a>
+            <a href="about.html">About</a>
+            <a href="sunglasses.html">Sunglasses</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Our Promise</h4>
+          <div class="footer-contact-list">
+            <span>Better Vision. A Brighter You.</span>
+          </div>
+          <div class="footer-promise-line"></div>
+        </div>
+
+        <div class="footer-col footer-visit-col">
+          <h4>Visit &amp; Contact</h4>
+          <div class="footer-contact-list">
+            <span data-setting="address">Devi Heights, Ammu Rai Complex, Main Road Bellare, Sullia TQ &ndash; 574212</span>
+            <span>Phone: <a href="tel:9535500007" data-setting-tel="phone">9535500007</a> &bull; Helpline: <a href="tel:7022597072" data-setting-tel="helpline">7022597072</a></span>
+            <span>Email: <a href="mailto:hello@opticland.in" data-setting-email="email">hello@opticland.in</a></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom-wave">
+      <div class="container">
+        <div class="footer-bottom">
+          <span>Copyright &copy; 2026 OpticLand. All rights reserved.</span>
+          <div class="footer-legal-links">
+            <button type="button" data-legal="privacy">Privacy Policy</button>
+            <span>|</span>
+            <button type="button" data-legal="terms">Terms &amp; Conditions</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product Detail Modal -->
+  <div class="modal-backdrop" id="productModal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalProductTitle">
+      <button type="button" class="modal-close" id="closeProductModal" aria-label="Close modal">&times;</button>
+      <div class="product-modal-grid">
+        <div class="product-modal-img">
+          <img id="modalProductImg" src="" alt="Product preview" />
+        </div>
+        <div class="product-modal-info">
+          <span class="product-type-tag" id="modalProductCategory">Category</span>
+          <h2 id="modalProductTitle" style="font-size:1.45rem; font-weight:800;">Product Name</h2>
+          <div id="modalProductPrice" style="font-size:1.15rem; font-weight:800; color:var(--primary-blue);"></div>
+          <p id="modalProductDesc" style="font-size:0.94rem; color:var(--text-muted);"></p>
+          <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:8px;">
+            <a id="modalWhatsappBtn" href="https://wa.me/919535500007" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">Enquire on WhatsApp</a>
+            <a href="contact.html" class="btn btn-outline btn-sm">Visit Showroom</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Legal Policy Modal -->
+  <div class="modal-backdrop" id="legalModal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="legalModalTitle" style="max-width:580px; padding:28px;">
+      <button type="button" class="modal-close" id="closeLegalModal" aria-label="Close modal">&times;</button>
+      <h2 id="legalModalTitle" style="margin-bottom:12px;">Policy</h2>
+      <div id="legalModalBody" style="font-size:0.93rem; color:var(--text-muted); line-height:1.7;"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toastNotification" role="status" aria-live="polite"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/supabase.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
